@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Checker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <h1>Age Checker</h1>
+
+        <form id="ageForm">
+
+            <label for="myText">Enter Your Age</label>
+
+            <input
+                type="number"
+                id="myText"
+                placeholder="Enter your age"
+                min="0"
+                step="1"
+            >
+
+            <button type="submit" id="mySubmit">
+                Check Age
+            </button>
+
+        </form>
+
+        <p id="resultElement" aria-live="polite"></p>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
